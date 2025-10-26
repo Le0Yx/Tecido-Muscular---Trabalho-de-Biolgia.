@@ -1,0 +1,177 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #f5d7d7, #ffeaea);
+  color: #222;
+}
+
+header {
+  background: #9e0404;
+  color: white;
+  text-align: center;
+  padding: 25px 10px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+nav button {
+  background: white;
+  color: #9e0404;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+nav button:hover {
+  background: #7a0202;
+  color: white;
+}
+
+main {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.secao {
+  display: none;
+  max-width: 900px;
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.secao.ativa {
+  display: block;
+  animation: fadeIn 0.5s forwards;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+.info-tecido {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.info-tecido img {
+  max-width: 100%;
+  max-height: 300px;
+  margin-top: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.caracteristicas {
+  background: #fff0f0;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 15px 0;
+  width: 100%;
+}
+
+.caracteristicas ul {
+  padding-left: 20px;
+}
+
+.caracteristicas li {
+  margin-bottom: 8px;
+}
+
+/* Estilos para o texto com tooltip */
+.tooltip-text {
+  color: #9e0404;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.tooltip-text:hover {
+  background-color: #fff0f0;
+  border-radius: 3px;
+  padding: 2px 4px;
+}
+
+/* Estilos para o tooltip de imagem */
+.tooltip {
+  display: none;
+  position: fixed;
+  background: white;
+  border: 2px solid #9e0404;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  z-index: 1000;
+  max-width: 350px;
+  text-align: center;
+  animation: fadeIn 0.3s ease;
+}
+
+.tooltip img {
+  max-width: 300px;
+  max-height: 200px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+}
+
+.tooltip p {
+  margin: 0;
+  font-size: 14px;
+  color: #666;
+  font-style: italic;
+  font-weight: bold;
+}
+
+.quiz .pergunta {
+  background: #fff0f0;
+  padding: 15px;
+  border-left: 5px solid #9e0404;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+
+.quiz button {
+  background-color: #b40404;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  margin: 4px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.quiz button:hover {
+  background-color: #7a0202;
+}
+
+.quiz button.respondido {
+  pointer-events: none;
+}
+
+footer {
+  background: #9e0404;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}

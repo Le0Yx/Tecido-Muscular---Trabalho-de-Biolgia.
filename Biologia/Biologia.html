@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biologia Interativa: Tecido Muscular</title>
+  <link rel="stylesheet" href="Style.css">
+  <script src="Script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Biologia Interativa: Tecido Muscular</h1>
+    <p>Explore os diferentes tipos de <strong>tecidos musculares</strong> do corpo humano</p>
+    <nav>
+      <button onclick="mostrarSecao('esqueletico')">💪 Estriado Esquelético</button>
+      <button onclick="mostrarSecao('cardiaco')">❤️ Estriado Cardíaco</button>
+      <button onclick="mostrarSecao('liso')">🔄 Tecido Liso</button>
+      <button onclick="mostrarSecao('quiz')">🧠 Quiz</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================== TECIDO ESTRIADO ESQUELÉTICO ================== -->
+    <section id="esqueletico" class="secao ativa">
+      <h2>Tecido Muscular Estriado Esquelético</h2>
+      <p>O <span class="tooltip-text" data-tipo="esqueletico" onmouseover="mostrarTooltip(event)" onmouseout="esconderTooltip()">tecido esquelético</span> está ligado aos ossos e é responsável pelos movimentos voluntários do corpo.</p>
+
+      <div class="info-tecido">
+        <div class="caracteristicas">
+          <h3>Características principais:</h3>
+          <ul>
+            <li>Células longas, cilíndricas e multinucleadas</li>
+            <li>Estriações transversais visíveis ao microscópio</li>
+            <li>Contração rápida e voluntária</li>
+            <li>Fadiga com facilidade</li>
+            <li>Responsável pela locomoção e movimentos corporais</li>
+          </ul>
+        </div>
+        <img src="TecidoEstriado.webp" alt="Tecido muscular estriado esquelético">
+      </div>
+    </section>
+
+    <!-- ================== TECIDO ESTRIADO CARDÍACO ================== -->
+    <section id="cardiaco" class="secao">
+      <h2>Tecido Muscular Estriado Cardíaco</h2>
+      <p>O <span class="tooltip-text" data-tipo="cardiaco" onmouseover="mostrarTooltip(event)" onmouseout="esconderTooltip()">tecido muscular cardíaco</span> forma a parede do coração e é responsável pelos batimentos cardíacos.</p>
+
+      <div class="info-tecido">
+        <div class="caracteristicas">
+          <h3>Características principais:</h3>
+          <ul>
+            <li>Células ramificadas com um ou dois núcleos centrais</li>
+            <li>Estriações transversais visíveis</li>
+            <li>Contração involuntária e rítmica</li>
+            <li>Presença de discos intercalares</li>
+            <li>Não apresenta fadiga</li>
+          </ul>
+        </div>
+        <img src="TecidoMuscular.jpg" alt="Tecido muscular estriado cardíaco">
+      </div>
+    </section>
+
+    <!-- ================== TECIDO MUSCULAR LISO ================== -->
+    <section id="liso" class="secao">
+      <h2>Tecido Muscular Liso</h2>
+      <p>O <span class="tooltip-text" data-tipo="liso" onmouseover="mostrarTooltip(event)" onmouseout="esconderTooltip()">tecido muscular liso</span> está presente nas paredes de órgãos internos e é responsável por movimentos involuntários.</p>
+
+      <div class="info-tecido">
+        <div class="caracteristicas">
+          <h3>Características principais:</h3>
+          <ul>
+            <li>Células fusiformes com um único núcleo central</li>
+            <li>Não apresenta estriações</li>
+            <li>Contração lenta e involuntária</li>
+            <li>Presente em órgãos ocos (estômago, intestino, vasos sanguíneos)</li>
+            <li>Resistente à fadiga</li>
+          </ul>
+        </div>
+        <img src="TecidoLiso.jpg" alt="Tecido muscular liso">
+      </div>
+    </section>
+
+    <!-- ================== QUIZ ================== -->
+    <section id="quiz" class="secao">
+      <h2>Quiz sobre Tecido Muscular</h2>
+      <p>Teste seus conhecimentos sobre os diferentes tipos de tecido muscular!</p>
+
+      <div class="quiz">
+        <div class="pergunta">
+          <p>1️⃣ Qual tipo de tecido muscular é responsável pelos movimentos voluntários?</p>
+          <button onclick="responder(this, true, 'quiz')">Estriado Esquelético</button>
+          <button onclick="responder(this, false, 'quiz')">Estriado Cardíaco</button>
+          <button onclick="responder(this, false, 'quiz')">Tecido Liso</button>
+        </div>
+        <div class="pergunta">
+          <p>2️⃣ Onde encontramos o tecido muscular estriado cardíaco?</p>
+          <button onclick="responder(this, true, 'quiz')">No coração</button>
+          <button onclick="responder(this, false, 'quiz')">Nos braços e pernas</button>
+          <button onclick="responder(this, false, 'quiz')">No estômago</button>
+        </div>
+        <div class="pergunta">
+          <p>3️⃣ Qual característica é exclusiva do tecido muscular liso?</p>
+          <button onclick="responder(this, false, 'quiz')">Possui estriações</button>
+          <button onclick="responder(this, false, 'quiz')">É de contração voluntária</button>
+          <button onclick="responder(this, true, 'quiz')">Não possui estriações</button>
+        </div>
+        <div class="pergunta">
+          <p>4️⃣ O que são discos intercalares?</p>
+          <button onclick="responder(this, false, 'quiz')">Estruturas presentes no tecido esquelético</button>
+          <button onclick="responder(this, true, 'quiz')">Junções especializadas no tecido cardíaco</button>
+          <button onclick="responder(this, false, 'quiz')">Tipo de célula do tecido liso</button>
+        </div>
+        <div id="resultado-quiz"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Tooltips individuais para cada tipo de tecido -->
+  <div id="tooltip-esqueletico" class="tooltip">
+    <img src="TecidoEstriadoMOUSE.jpg" alt="Tecido Esquelético">
+    <p>Tecido Muscular Estriado Esquelético</p>
+  </div>
+
+  <div id="tooltip-cardiaco" class="tooltip">
+    <img src="TecidoMuscularMOUSE.webp" alt="Tecido Cardíaco">
+    <p>Tecido Muscular Cardíaco</p>
+  </div>
+
+  <div id="tooltip-liso" class="tooltip">
+    <img src="TecidoLisoMOUSE.webp" alt="Tecido Liso">
+    <p>Tecido Muscular Liso</p>
+  </div>
+
+  <footer>
+    <p>Trabalho de Biologia — Tecido Muscular</p>
+  </footer>
+
+</body>
+</html>
